@@ -1,7 +1,7 @@
 {
- "key": "cd471627",
+ "key": "4cb7dade",
  "stars": 0,
- "contributions": 38,
+ "contributions": 51,
  "repos": 3,
  "followers": 0,
  "languages": [],
@@ -99,31 +99,35 @@
    {
     "c": 25,
     "day": 9,
+    "today": false
+   },
+   {
+    "c": 15,
+    "day": 10,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 2
  },
  "pins": [],
  "all": [
   {
-   "name": "Setting-Fail2ban-default",
-   "url": "https://github.com/DevMonight/Setting-Fail2ban-default",
-   "text": "",
+   "name": "SSH-Safety",
+   "url": "https://github.com/DevMonight/SSH-Safety",
+   "text": "ssh key and safety login",
    "fork": false,
    "stars": 0,
    "language": null,
    "topics": []
   },
   {
-   "name": "App",
-   "url": "https://github.com/DevMonight/App",
+   "name": "Setting-Fail2ban-default",
+   "url": "https://github.com/DevMonight/Setting-Fail2ban-default",
    "text": "",
    "fork": false,
    "stars": 0,
